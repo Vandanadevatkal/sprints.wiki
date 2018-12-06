@@ -9,4 +9,4 @@ SPRINT TESSTING:
    The stepper motor connected to maker bot is driven by L298N.According to the programe coded in arduino the maker bot moves 
     * The movement of maker bot here is of a ZIG-ZAG kind.
 CIRCUIT CONNECTIONS:
-![](https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiwz9zl_IvfAhUbk3AKHVy_DDIQjRx6BAgBEAU&url=http%3A%2F%2Fqqtrading.com.my%2Fstepper-motor-driver-module-L298N&psig=AOvVaw2xqgmLN7E-NAEpvLhekHvi&ust=1544212176044468)
+![](http://qqtrading.com.my/image/contents/Circuito-L298N-motor-de-passo.jpg)
