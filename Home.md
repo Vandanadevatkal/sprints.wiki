@@ -10,3 +10,8 @@ SPRINT TESSTING:
     * The movement of maker bot here is of a ZIG-ZAG kind.
 CIRCUIT CONNECTIONS:
 ![](http://qqtrading.com.my/image/contents/Circuito-L298N-motor-de-passo.jpg)
+
+
+SPRINT 2 (EGG HOLDING)
+
+FLOW CHART:
